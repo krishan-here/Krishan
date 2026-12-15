@@ -1,0 +1,341 @@
+PORTFOLIO WEBSITE BUILD BRIEF For Codex — Personal Web Developer
+Portfolio
+
+PROJECT GOAL Build a polished, modern, responsive portfolio website that
+presents me as a professional web developer and helps me attract
+freelance clients. The site should communicate the services I offer,
+demonstrate the quality of my work, build trust, and make it easy for
+potential clients to contact me.
+
+This is a client-focused portfolio, not just an online resume.
+Prioritize business outcomes, clarity, credibility, and conversion.
+
+POSITIONING Primary positioning: Web Developer & Digital Solutions
+Partner
+
+Core message: I build modern websites and web applications that help
+businesses grow.
+
+I offer: - Business websites and landing pages - Website redesigns and
+improvements - Custom web applications - Website maintenance and ongoing
+support
+
+Target audience: - Small and medium-sized businesses - Founders and
+entrepreneurs - Local businesses - Teams that need a custom internal
+tool or web application
+
+TONE AND BRAND - Professional, confident, approachable, and clear. -
+Modern and premium, but not flashy or overly corporate. - Use
+straightforward English. Avoid exaggerated marketing claims. - Do not
+describe me as an agency or imply I have a large team. This is an
+individual developer portfolio. - Do not invent client names,
+testimonials, project metrics, awards, or business results. - Clearly
+label self-initiated concepts and demos as concept projects or personal
+projects.
+
+DESIGN DIRECTION Create a clean, premium visual identity with: - Light
+theme as the default. - Warm off-white or very light neutral
+background. - Dark charcoal text with one restrained accent color (blue
+or another tasteful modern accent). - Strong typography and generous
+whitespace. - Clear visual hierarchy and consistent spacing. - Subtle
+borders, soft shadows, and restrained rounded corners. - Small,
+purposeful animations and hover states. - A polished responsive layout
+for desktop, tablet, and mobile. - Excellent readability and
+accessibility.
+
+Avoid: - Overly colorful gradients everywhere. - Excessive
+glassmorphism. - Too many cards or floating elements. - Unnecessary
+animations or distracting effects. - Generic template-like layouts. -
+Huge blocks of text.
+
+SITE STRUCTURE Build this as a high-quality single-page portfolio with
+smooth anchor navigation. Structure it so individual project case-study
+pages can be added later.
+
+1.  HEADER / NAVIGATION Include:
+
+-   A simple text-based personal brand or wordmark. Use a placeholder if
+    my final brand name is not supplied.
+-   Navigation links: Work, Services, About, Contact.
+-   A prominent “Let’s Talk” or “Contact Me” button.
+-   Sticky header on scroll, if it looks good.
+-   Mobile navigation menu with accessible open/close behavior.
+
+2.  HERO SECTION This is the most important section. It should
+    immediately explain what I do and encourage visitors to explore my
+    work or contact me.
+
+Main headline: “I build modern websites and web applications that”
+
+The final phrase should rotate automatically every 2.5–3 seconds, with a
+smooth fade-and-slide-up transition. Keep the first part fixed and
+animate only the changing phrase. Respect reduced-motion preferences and
+ensure the animation does not cause layout shifts.
+
+Rotating phrases (use these exact phrases initially): - help businesses
+grow. - turn ideas into digital products. - create better customer
+experiences. - make everyday business easier. - solve real-world
+problems.
+
+The default/initial phrase should be: “help businesses grow.”
+
+Supporting paragraph: “I’m a web developer focused on building
+thoughtful, reliable digital experiences — from business websites to
+custom web applications.”
+
+Primary CTA: “View My Work” — scrolls to the work section.
+
+Secondary CTA: “Let’s Work Together” — scrolls to the contact section or
+opens the contact email action.
+
+Optional small details: - “Available for freelance projects” only if
+this is appropriate and I can easily update it. - Links to GitHub and
+LinkedIn, using placeholders until actual URLs are supplied. - A profile
+photo can be added later. Do not generate or invent a portrait. Use a
+tasteful placeholder or omit the image until I provide one.
+
+3.  SERVICES SECTION Section heading: “How I Can Help”
+
+Intro: “From a business website to a custom web application, I can help
+turn your requirements into a useful, polished product.”
+
+Show four services, each with a short outcome-focused description:
+
+A. Business Website Development “Modern, responsive websites that help
+businesses present their services clearly, build trust, and reach more
+customers.”
+
+B. Website Redesign “Improve an outdated or difficult-to-use website
+with a cleaner design, better usability, and a responsive experience.”
+
+C. Custom Web Applications “Build practical web applications and
+internal tools that simplify workflows and solve specific business
+problems.”
+
+D. Website Maintenance & Support “Keep your website reliable with bug
+fixes, updates, improvements, and ongoing technical support.”
+
+Use simple icons or restrained visual treatments. Do not overcomplicate
+this section.
+
+4.  SELECTED WORK / PROJECTS Section heading: “Selected Work” Intro: “A
+    selection of projects that demonstrate my approach to building
+    useful, thoughtful digital experiences.”
+
+Display project cards with: - Project title - Project category -
+Screenshot or project image - Short summary - My role / contribution -
+Relevant technologies - Live demo link, if available - GitHub link, if
+public and appropriate
+
+Projects to include:
+
+PROJECT 1: SPORTS CLUB WEBSITE — CONCEPT Category: Business Website /
+Website Redesign Status: Self-initiated concept demo; not a commissioned
+client project. Description: “A modern website concept for a sports
+club, designed to make its sports facilities, activities, and food
+offerings easier to discover.” Contribution: “Designed and developed a
+premium homepage concept with a focus on clear navigation, strong visual
+presentation, and responsive layout.” Technologies: Use only
+technologies actually present in the project repository. Do not guess.
+Links: Add placeholders for the live demo and GitHub repository. I will
+provide the URLs.
+
+Important: Clearly label this as a concept/demo. Do not imply the sports
+club hired me or uses this website.
+
+PROJECT 2: CREATORHUB Category: Full-Stack Web Application Description:
+“A personal content-management dashboard concept for creators to
+organize content ideas, manage media, and plan publishing across social
+platforms.” Contribution: “Built the application interface and backend
+workflows for managing ideas, media uploads, content status, and
+planning.” Known technologies / tools: - React - Vite - JavaScript -
+Express - Prisma - PostgreSQL - Cloudinary - FullCalendar Only display
+technologies that are confirmed in the actual project. Links: Add
+placeholders for live demo and GitHub repository. I will provide the
+URLs.
+
+PROJECT 3: YOUTUBE SUBSCRIBER BANNER UPDATER Category: Automation / Web
+Tool Description: “A tool concept for keeping a YouTube channel banner
+updated with the latest subscriber count.” Contribution: “Present the
+project as an automation-focused tool that combines subscriber data with
+a reusable banner design.” Technologies: Confirm from the actual
+implementation before displaying. Links: Add placeholders for demo and
+GitHub.
+
+Important: If the project is still a prototype or concept, label it
+accurately. Do not claim it is fully automated or deployed unless that
+is true.
+
+PROJECT 4: SNAPFISH — PHOTO AUTO-ENHANCE Category: Professional
+Experience / Product Feature Description: “Worked on an Auto-enhance
+photo-editing feature within an existing photo-editing experience.”
+Contribution: “Contributed to integrating an enhancement workflow that
+could apply photo corrections based on image scenes or conditions, with
+an option for users to turn the feature off.” Context: This was part of
+my professional work at Snapfish. Keep the description accurate and do
+not disclose confidential implementation details. Technologies: Only
+include technologies I confirm and am allowed to disclose. Links: Do not
+add a public demo or source-code link unless one is available and
+approved for sharing.
+
+PROJECT PRESENTATION RULES - Give each project a strong visual
+preview. - Use consistent image ratios and card layouts. - Make the
+project title and summary easy to scan. - Add clear “View Project” /
+“View Demo” links only when URLs exist. - Do not fabricate screenshots.
+If no screenshot is available, create a neutral placeholder area that
+can be replaced later. - Make it easy for me to add, remove, or edit
+projects from one data/configuration file if practical. - Consider a
+featured project layout for the strongest project, with the remaining
+projects in a responsive grid.
+
+5.  ABOUT SECTION Section heading: “A Little About Me”
+
+Suggested copy: “I’m a web developer with around three years of
+professional experience building web experiences. My work spans frontend
+development, backend functionality, and turning ideas or requirements
+into practical digital products.
+
+I enjoy solving problems, improving existing products, and building
+tools that make things simpler for the people using them.”
+
+Keep this section concise and human. Do not overemphasize my travel
+background; this portfolio is focused on my software development and
+freelance services.
+
+Optional details: - Around 3 years of software development experience. -
+Previously worked as a software engineer. - Based in India; available
+for remote collaboration, if accurate. Use an editable
+content/configuration structure so these details can be updated easily.
+
+6.  SKILLS / TECHNOLOGIES Section heading: “Tools I Work With”
+
+Organize skills into categories: Frontend: - JavaScript - React - HTML -
+CSS
+
+Backend: - Node.js - Express.js
+
+Database / ORM: - PostgreSQL - Prisma
+
+Tools & Platforms: - Git - GitHub - Postman - Vercel - Render -
+Cloudinary
+
+Important: - Treat this as an editable list. - Only show technologies I
+can confidently discuss and use. - Do not add skill percentage bars or
+arbitrary proficiency scores. - Do not make the section look like a wall
+of logos.
+
+7.  HOW I WORK / PROCESS Section heading: “A Clear Process, From Idea to
+    Launch”
+
+Show four steps:
+
+01 — Discover “Understand your business, goals, users, and
+requirements.”
+
+02 — Plan “Define the scope, structure, and approach before development
+begins.”
+
+03 — Build “Develop the solution with attention to usability,
+responsiveness, and quality.”
+
+04 — Launch & Support “Test, deploy, and help keep the solution running
+smoothly.”
+
+Keep this section simple and reassuring. Do not promise timelines before
+understanding project scope.
+
+8.  EXPERIENCE SECTION Section heading: “Experience”
+
+Include an editable experience entry: Role: Software Engineer Company:
+Snapfish Duration: Add the correct dates after I provide them.
+Description: “Worked on web product features and user-facing
+functionality, including contributions to a photo Auto-enhance
+experience.”
+
+Do not invent employment dates, job titles beyond what is supplied,
+metrics, or responsibilities. Leave missing details as editable
+placeholders rather than displaying fake information.
+
+9.  CONTACT SECTION Section heading: “Have a project in mind?”
+    Supporting copy: “Tell me what you’re looking to build or improve.
+    Share a few details and I’ll get back to you.”
+
+Include: - Email address placeholder. - LinkedIn placeholder. - GitHub
+placeholder. - A simple contact form with Name, Email, Project Details,
+and Submit. - Clear success and error states. - Basic form validation
+and spam protection where feasible.
+
+Do not make the form appear to work unless it is connected to a real
+submission endpoint. If no backend or form service is configured,
+provide a clear email CTA (mailto) as a working alternative and leave a
+clearly documented integration point for the form.
+
+Footer: - Personal brand/name placeholder. - Short line: “Building
+useful things for the web.” - Navigation links. - Copyright year should
+update automatically.
+
+FUNCTIONAL REQUIREMENTS - Fully responsive across mobile, tablet, and
+desktop. - Fast loading and optimized images. - Semantic HTML and
+accessible labels. - Keyboard-accessible navigation and controls. -
+Visible focus states. - Good color contrast. - Smooth anchor scrolling,
+while respecting reduced-motion preferences. - Rotating hero text must
+not shift the layout. - Links should have clear hover/focus states. -
+External links should be handled safely. - Add a custom 404 page only if
+the chosen routing setup requires it. - Add basic SEO metadata: page
+title, meta description, Open Graph title/description/image
+placeholders, favicon placeholder. - Use descriptive alt text for
+meaningful images. - Avoid unnecessary dependencies.
+
+TECHNICAL APPROACH First inspect the existing repository before changing
+anything. Identify the current framework, dependencies, structure, and
+styling conventions. Reuse the existing stack if it is suitable. Do not
+replace the project setup unnecessarily.
+
+If starting from scratch, use a modern React setup such as Vite with a
+clean component structure. Use the styling approach already present in
+the repository where possible.
+
+Suggested component breakdown: - Header - Hero - Services - Projects /
+ProjectCard - About - Skills - Process - Experience - Contact - Footer
+
+Keep content data separate from presentation where practical,
+especially: - Navigation items - Rotating hero phrases - Services -
+Projects - Skills - Experience - Social/contact links
+
+Use reusable components and maintainable code. Keep the implementation
+straightforward rather than introducing complex architecture for a small
+portfolio.
+
+CONTENT AND PLACEHOLDER RULES I will provide or confirm the following
+later: - My display name / personal brand - Profile photo, if needed -
+Email address - LinkedIn URL - GitHub URL - Project demo URLs - Project
+repository URLs - Employment dates - Final availability status
+
+Use clearly identifiable placeholders for missing information. Do not
+invent personal details, links, testimonials, client logos, metrics, or
+project outcomes.
+
+DELIVERABLES 1. A complete, polished, responsive portfolio website
+implemented in the existing repository. 2. Clean, reusable, maintainable
+components. 3. A clear place to update portfolio content and links. 4.
+Working navigation, CTAs, and hero text rotation. 5. A README with: -
+How to install dependencies - How to run locally - How to build for
+production - Where to update personal details and project content - How
+to connect the contact form - How to deploy the site
+
+IMPLEMENTATION WORKFLOW 1. Inspect the existing repository and report
+the current stack and structure. 2. Briefly propose the implementation
+plan. 3. Build the portfolio using the existing stack and conventions.
+4. Run the project and check for build errors. 5. Test the layout at
+mobile, tablet, and desktop widths. 6. Check all navigation links, CTAs,
+animations, and form behavior. 7. Fix obvious visual or functional
+issues before considering the task complete.
+
+QUALITY BAR The final result should feel like a real freelance
+developer’s professional website: visually polished, credible, easy to
+navigate, and focused on helping potential clients understand what I can
+build and how to contact me.
+
+Do not stop after creating a basic template. Pay attention to spacing,
+typography, responsive behavior, visual consistency, and the quality of
+the project presentation.
