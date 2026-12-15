@@ -6,7 +6,6 @@ export const personal = {
   github: 'https://github.com/krishan-here',
   location: 'India · Remote collaboration',
   availability: 'Available for freelance projects',
-  contactEndpoint: '',
 };
 
 export const navigation = [

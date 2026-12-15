@@ -5,7 +5,7 @@ function ProjectPreview({ project }: { project: Project }) {
     <div
       className={`project-preview preview-${project.id}`}
       role='img'
-      aria-label={`${project.previewLabel} preview placeholder`}>
+      aria-label={`${project.previewLabel} project preview`}>
       <div className='preview-window'>
         <div className='preview-top'>
           <span />

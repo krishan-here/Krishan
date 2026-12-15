@@ -13,6 +13,8 @@ export function Contact() {
     type: 'idle',
     message: '',
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const web3FormsAccessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -40,9 +42,8 @@ export function Contact() {
 
     setStatus({ type: 'idle', message: '' });
 
-    const web3FormsAccessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
-
     if (web3FormsAccessKey) {
+      setIsSubmitting(true);
       try {
         const response = await fetch(WEB3FORMS_ENDPOINT, {
           method: 'POST',
@@ -82,6 +83,8 @@ export function Contact() {
           message:
             'The form could not be submitted. Please email me directly instead.',
         });
+      } finally {
+        setIsSubmitting(false);
       }
       return;
     }
@@ -182,8 +185,9 @@ export function Contact() {
           </div>
           <button
             className='button form-submit'
-            type='submit'>
-            Send Project Details
+            type='submit'
+            disabled={isSubmitting}>
+            {isSubmitting ? 'Sending...' : 'Send Project Details'}
           </button>
           <p
             className={`form-status ${status.type}`}
@@ -192,7 +196,9 @@ export function Contact() {
             {status.message}
           </p>
           <p className='form-note'>
-            Submit sends your project details securely through Web3Forms.
+            {web3FormsAccessKey
+              ? 'Submit sends your project details securely through Web3Forms.'
+              : 'Submit prepares a project enquiry in your email app.'}
           </p>
         </form>
       </div>
