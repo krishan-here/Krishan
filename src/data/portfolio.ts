@@ -71,14 +71,14 @@ export const projects: Project[] = [
     id: 'sports-club',
     title: 'Sports Club Website',
     category: 'Business Website / Website Redesign',
-    status: 'Self-initiated concept demo',
+    status: 'CASE STUDY',
     description:
-      'A modern website concept for a sports club, designed to make its sports facilities, activities, and food offerings easier to discover.',
+      'A modern, conversion-focused website built for a multi-facility sports club to showcase athletic amenities, dining offerings, and membership tiers in one intuitive experience.',
     contribution:
-      'Designed and developed a premium homepage concept with a focus on clear navigation, strong visual presentation, and responsive layout.',
+      'Streamlined membership inquiry flow, clear facility and dining discovery, high-contrast editorial UI, and mobile-first responsive performance.',
     technologies: ['React', 'Vite', 'JavaScript'],
     // technologyNote: 'Technology details pending repository confirmation.',
-    previewLabel: 'Club concept',
+    previewLabel: 'BUSINESS WEBSITE',
     imageUrl: 'sportclub_demo.png',
     demoUrl: 'https://sportclub-demo-mocha.vercel.app/',
     featured: true,
@@ -87,11 +87,11 @@ export const projects: Project[] = [
     id: 'creatorhub',
     title: 'CreatorHub',
     category: 'Full-Stack Web Application',
-    status: 'Personal concept',
+    status: 'PRODUCT',
     description:
-      'A personal content-management dashboard concept for creators to organize content ideas, manage media, and plan publishing across social platforms.',
+      'A full-stack content operations dashboard built to centralize media assets, track production pipelines, and schedule multi-platform publishing from one workspace.',
     contribution:
-      'Built the application interface and backend workflows for managing ideas, media uploads, content status, and planning.',
+      'Role-based dashboard, cloud media management, calendar scheduling, and end-to-end status tracking.',
     technologies: [
       'React',
       'Vite',
@@ -110,11 +110,11 @@ export const projects: Project[] = [
     id: 'youtube-banner',
     title: 'YouTube Subscriber Banner Updater',
     category: 'Automation / Web Tool',
-    status: 'Prototype concept',
+    status: 'AUTOMATION TOOL',
     description:
-      'A tool concept for keeping a YouTube channel banner updated with the latest subscriber count.',
+      'An automated workflow that pulls live channel metrics via the YouTube Data API, dynamically renders an updated channel banner, and publishes it on a schedule without manual edits.',
     contribution:
-      'Presenting the project as an automation-focused tool that combines subscriber data with a reusable banner design.',
+      'Google OAuth 2.0 authentication, automated cron triggers via GitHub Actions, and dynamic image generation.',
     technologies: [
       'React.js',
       'Node.js',

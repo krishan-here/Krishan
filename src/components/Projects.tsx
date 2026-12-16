@@ -53,7 +53,7 @@ function ProjectCard({ project }: { project: Project }) {
         <h3>{project.title}</h3>
         <p className='project-description'>{project.description}</p>
         <p className='project-contribution'>
-          <strong>Contribution:</strong> {project.contribution}
+          <strong>Key Feature:</strong> {project.contribution}
         </p>
         <div
           className='technology-list'
