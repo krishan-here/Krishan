@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { navigation, personal } from '../data/portfolio';
+import { ThemeSwitcher } from './ThemeSwitcher';
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -52,6 +53,7 @@ export function Header() {
             {item.label}
           </a>
         ))}
+        <ThemeSwitcher />
         <a
           className='button button-small'
           href='#contact'
